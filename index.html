@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy & Gizlilik Politikası - Paw Path / Pati Yolu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #6C5CE7;
+            --primary-hover: #5A4AD1;
+            --bg-color: #F8F9FD;
+            --card-bg: #FFFFFF;
+            --text-main: #2D3436;
+            --text-muted: #636E72;
+            --border-color: #E2E8F0;
+            --shadow: 0 10px 30px rgba(108, 92, 231, 0.06);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: var(--card-bg);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative top gradient bar */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #6C5CE7, #A8A5FF);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .logo-area {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        /* Tab Switcher Styles */
+        .tab-container {
+            display: flex;
+            background-color: #F1F2F6;
+            padding: 6px;
+            border-radius: 14px;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            flex: 1;
+            border: none;
+            background: transparent;
+            padding: 12px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background-color: var(--card-bg);
+            color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(108, 92, 231, 0.12);
+        }
+
+        /* Content Sections */
+        .policy-content {
+            display: none;
+        }
+
+        .policy-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-left: 5px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            color: var(--text-muted);
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        li::before {
+            content: "🐾";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.8rem;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border-bottom: 1px dashed var(--primary-color);
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+            border-bottom-style: solid;
+        }
+
+        .contact-box {
+            background-color: #F8F9FD;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 16px;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+            .container {
+                padding: 25px 20px;
+                border-radius: 18px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-area">🐾</div>
+            <h1>Paw Path</h1>
+            <p class="subtitle">Privacy Policy & Gizlilik Politikası</p>
+            
+            <div class="tab-container">
+                <button class="tab-btn active" onclick="switchLanguage('tr')">Türkçe</button>
+                <button class="tab-btn" onclick="switchLanguage('en')">English</button>
+            </div>
+        </header>
+
+        <main id="content-tr" class="policy-content active">
+            <section>
+                <p><strong>Son Güncelleme:</strong> 5 Haziran 2026</p>
+                <p>Bu gizlilik politikası, <strong>com.pawpath.patiyolu</strong> paket adına sahip <strong>Paw Path (Pati Yolu)</strong> mobil uygulaması için geçerlidir. Oyunu oynayarak bu politikada belirtilen veri süreçlerini kabul etmiş olursunuz.</p>
+            </section>
+
+            <section>
+                <h2>1. Toplanan Bilgiler</h2>
+                <p>Paw Path, kullanıcı deneyimini iyileştirmek için yalnızca anonim veriler toplar. Kişisel bilgilerinizi (ad, e-posta, telefon numarası vb.) doğrudan toplamıyoruz veya saklamıyoruz.</p>
+                <ul>
+                    <li><strong>Anonim Cihaz ve Oyun Verileri:</strong> Bölüm tamamlama durumu, kazanılan sticker'lar ve oyun içi ayarlar gibi veriler yalnızca cihazınızda yerel olarak saklanır.</li>
+                    <li><strong>Hata ve Performans Verileri:</strong> Uygulamanın çökmesi durumunda anonim hata raporları toplanabilir.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. Çocukların Gizliliği</h2>
+                <p>Paw Path her yaştan çocuk için uygundur ve COPPA (Çocukların Çevrimiçi Gizliliğini Koruma Yasası) ile uyumludur.</p>
+                <ul>
+                    <li>Çocuklardan hiçbir şekilde kişisel bilgi talep etmiyor veya toplamıyoruz.</li>
+                    <li>Uygulamada gösterilen reklamlar çocuk güvenli sınırlara tabi tutulmuştur.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Üçüncü Taraf Hizmetleri ve Reklamlar</h2>
+                <p>Uygulamada, oyun içi reklam sunumu sağlamak amacıyla Google AdMob SDK'sı kullanılmaktadır. AdMob, reklamların kişiselleştirilmesi ve analizi için cihaz kimliği gibi anonim verileri işleyebilir.</p>
+                <p>AdMob'un gizlilik ilkeleri hakkında daha fazla bilgi almak için Google'ın resmi politikasını inceleyebilirsiniz:</p>
+                <p>👉 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik ve Şartlar Politikası</a></p>
+            </section>
+
+            <section>
+                <h2>4. İzinler</h2>
+                <p>Uygulama, oyun içi çarpışmalar veya adımlar sırasında size daha iyi bir geri bildirim sunmak adına yalnızca **Titreşim (Vibration)** iznini kullanır. Bu izin dışında herhangi bir özel cihaz izni (kamera, galeri, konum vb.) talep edilmez.</p>
+            </section>
+
+            <section>
+                <h2>5. İletişim</h2>
+                <p>Bu gizlilik politikası hakkında sorularınız veya geri bildirimleriniz varsa bizimle iletişime geçebilirsiniz:</p>
+                <div class="contact-box">
+                    <p><strong>E-posta:</strong> <a href="mailto:snaprix.support@gmail.com">snaprix.support@gmail.com</a></p>
+                </div>
+            </section>
+        </main>
+
+        <main id="content-en" class="policy-content">
+            <section>
+                <p><strong>Last Updated:</strong> June 5, 2026</p>
+                <p>This privacy policy applies to the mobile application <strong>Paw Path (Pati Yolu)</strong>, registered under the package name <strong>com.pawpath.patiyolu</strong>. By playing the game, you agree to the data practices described in this policy.</p>
+            </section>
+
+            <section>
+                <h2>1. Information We Collect</h2>
+                <p>Paw Path only collects anonymous data to improve user experience. We do not directly collect or store personal information (such as name, email, or phone number).</p>
+                <ul>
+                    <li><strong>Anonymous Device & Gameplay Data:</strong> Level completion status, stickers collected, and in-game settings are stored locally on your device only.</li>
+                    <li><strong>Crash & Performance Data:</strong> Anonymous crash reports may be gathered in case the app experiences issues.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>2. Children's Privacy</h2>
+                <p>Paw Path is designed for all ages, including children, and is compliant with COPPA (Children's Online Privacy Protection Act).</p>
+                <ul>
+                    <li>We do not request or collect any personal information from children.</li>
+                    <li>Advertisements displayed in-app are strictly filtered to ensure they are child-safe.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Third-Party Services & Ads</h2>
+                <p>We use Google AdMob SDK to display advertisements. AdMob may process anonymous identifiers and device data for ad personalization and analytics.</p>
+                <p>For more information, please refer to Google's official privacy policy:</p>
+                <p>👉 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy & Terms Policy</a></p>
+            </section>
+
+            <section>
+                <h2>4. Device Permissions</h2>
+                <p>The app only requests the **Vibration** permission to provide tactile haptic feedback during gameplay collision effects. No other sensitive permissions (camera, location, gallery, etc.) are requested.</p>
+            </section>
+
+            <section>
+                <h2>5. Contact Us</h2>
+                <p>If you have any questions or feedback regarding this Privacy Policy, please contact us at:</p>
+                <div class="contact-box">
+                    <p><strong>Email:</strong> <a href="mailto:snaprix.support@gmail.com">snaprix.support@gmail.com</a></p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Paw Path. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            // Remove active class from all buttons and contents
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.policy-content').forEach(content => content.classList.remove('active'));
+
+            // Find current active elements
+            if (lang === 'tr') {
+                document.querySelector('button[onclick="switchLanguage(\'tr\')"]').classList.add('active');
+                document.getElementById('content-tr').classList.add('active');
+            } else {
+                document.querySelector('button[onclick="switchLanguage(\'en\')"]').classList.add('active');
+                document.getElementById('content-en').classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
